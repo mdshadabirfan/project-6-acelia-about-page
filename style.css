@@ -1,0 +1,118 @@
+@font-face {
+    font-family: inter;
+    src: url(./Inter-VariableFont_opsz\,wght.ttf);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: inter;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background: #001D21;
+    color: #fafafa;
+    /* overflow: hidden; */
+}
+main{
+    width: 100%;
+    padding: 0px 50px 70px 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 0.3fr 1fr 2fr;
+    grid-template-areas: "nav nav nav"
+                         "section section section"
+                         "div1 div2 div3"
+    ;
+    column-gap: 25px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    grid-area: nav;
+}
+nav #navLeft{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+nav #navLeft img{
+    width: 110px;
+    object-fit: cover;
+    object-position: center;
+    cursor: pointer;
+}
+nav #navLeft h3{
+    font-size: 16px;
+    font-weight: 300;
+    cursor: pointer;
+    color: #fffc;
+}
+nav #navLeft h3:hover{
+    color: white;
+}
+nav button{
+    background-color: #fff;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease-in;
+}
+nav button:hover{
+    background-color: #CDCBFF;
+    transform: scale(0.98);
+}
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    grid-area: section;
+    gap: 10px;
+    margin-top: 40px;
+}
+section h1{
+    width: 70%;
+    text-align: center;
+    font-size: 68px;
+    font-weight: 400;
+}
+
+section p{
+    width: 42%;
+    text-align: center;
+    color: #bfbebe;
+    line-height: 1.5;
+}
+
+#div1, #div2, #div3{
+    background-position: center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    border-radius: 25px;
+    margin-top: 60px;
+    transition:  all 0.5s ease-in;
+    cursor: pointer;
+
+}
+#div1{
+    background: url(./img1.webp);
+    grid-area: div1;
+}
+#div2{
+    background: url(./img2.webp);
+    grid-area: div2;
+}
+#div3{
+    background: url(./img3.webp);
+    grid-area: div3;
+}
+#div1:hover, #div2:hover, #div3:hover{
+    transform: scale(1.02);
+    filter: grayscale(100%);
+}
